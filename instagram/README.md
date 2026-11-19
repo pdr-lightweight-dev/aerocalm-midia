@@ -14,6 +14,7 @@ Formato das imagens: 1080 × 1350 (4:5).
 | Pasta | O que é | Situação |
 |---|---|---|
 | `reels/apresentacao` | Vídeo de apresentação da Alba (institucional, para fixar no perfil), 1080 × 1920, 25 s, trilha em 8 bits, Alba em primeira pessoa, fim com "Baixe grátis" + App Store e Google Play | Pronto, não publicado |
+| `reels/turbina` | "Se uma turbina parar de funcionar, você perceberia?" (entretenimento, sem marca no fim), 1080 × 1920, 38 s, mesma trilha em 8 bits, 7 cenas com frase + etiquetas de dados; legenda PT e EN com fontes em `legenda.md` | Pronto, não publicado |
 
 A trilha e os efeitos foram feitos em código, sem amostras de terceiros.
 

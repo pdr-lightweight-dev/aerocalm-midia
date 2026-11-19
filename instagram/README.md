@@ -13,7 +13,7 @@ Formato das imagens: 1080 × 1350 (4:5).
 
 | Pasta | O que é | Situação |
 |---|---|---|
-| `reels/apresentacao` | Vídeo de apresentação da Alba (institucional, para fixar no perfil), 1080 × 1920, 23,8 s, com trilha | Pronto, não publicado |
+| `reels/apresentacao` | Vídeo de apresentação da Alba (institucional, para fixar no perfil), 1080 × 1920, 25 s, trilha em 8 bits, Alba em primeira pessoa, fim com "Baixe grátis" + App Store e Google Play | Pronto, não publicado |
 
 A trilha e os efeitos foram feitos em código, sem amostras de terceiros.
 

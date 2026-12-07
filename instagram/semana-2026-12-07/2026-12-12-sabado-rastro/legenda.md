@@ -1,6 +1,6 @@
 # Por que o avião deixa um rastro branco no céu?
 
-Data proposta: Sábado, 12/12, 08:00 (horário de Brasília).
+Data: Sábado, 12/12, 08:00 (horário de Brasília).
 
 Vídeo 1080 × 1920, 31 s, em looping (rastro-v3). Capa em `capa.png`.
 

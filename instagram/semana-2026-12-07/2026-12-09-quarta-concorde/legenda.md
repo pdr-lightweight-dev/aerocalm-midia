@@ -1,6 +1,6 @@
 # Avião da semana: Concorde
 
-Data proposta: Quarta, 9/12, 08:00 (horário de Brasília).
+Data: Quarta, 9/12, 08:00 (horário de Brasília).
 
 Vídeo 1080 × 1920, 31 s, em looping (concorde-v4). Capa em `capa.png`.
 

@@ -1,6 +1,6 @@
 # Seu pet pode voar com você?
 
-Data proposta: Quinta, 10/12, 08:00 (horário de Brasília).
+Data: Quinta, 10/12, 08:00 (horário de Brasília).
 
 Vídeo 1080 × 1920, 31 s, em looping (pet-v3). Capa em `capa.png`.
 

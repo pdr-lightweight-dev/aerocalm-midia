@@ -1,6 +1,6 @@
 # Máscara de oxigênio no avião: pra que serve?
 
-Data proposta: Segunda, 14/12, 08:00 (horário de Brasília).
+Data: Sexta, 11/12, 08:00 (horário de Brasília).
 
 Vídeo 1080 × 1920, 31 s, em looping (mascaras-v3). Capa em `capa.png`.
 

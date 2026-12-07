@@ -1,6 +1,6 @@
 # Por que os aviões são brancos?
 
-Data proposta: Terça, 8/12, 08:00 (horário de Brasília).
+Data: Terça, 8/12, 08:00 (horário de Brasília).
 
 Vídeo 1080 × 1920, 31 s, em looping (branco-v4). Capa em `capa.png`.
 

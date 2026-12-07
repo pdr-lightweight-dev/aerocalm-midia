@@ -1,6 +1,6 @@
 # Carrossel institucional: Conheça a Alba
 
-Data proposta: Terça, 15/12, 08:00 (horário de Brasília).
+Data: Terça, 15/12, 08:00 (horário de Brasília).
 
 Seis slides 1080 × 1350, na ordem `01.png` a `06.png`.
 

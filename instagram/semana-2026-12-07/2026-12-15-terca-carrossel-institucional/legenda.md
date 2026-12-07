@@ -2,7 +2,7 @@
 
 Data: Terça, 15/12, 08:00 (horário de Brasília).
 
-Seis slides 1080 × 1350, na ordem `01.png` a `06.png`.
+Seis slides 1080 × 1350, na ordem `01.png` a `06.png`. O TikTok não aceita PNG em post de fotos, então as mesmas imagens em JPEG estão em `tiktok-jpg/`.
 
 ## Instagram
 

@@ -15,8 +15,6 @@ Avião da semana: Concorde
 ```
 Avião da semana: Concorde
 
-Avião da semana: Concorde.
-
 Ele voava a duas vezes a velocidade do som: 2.160 km/h, a até 18 mil metros de altura. De Londres a Nova York, levava pouco menos de 3h30.
 
 Nessa velocidade, de São Paulo ao Rio seriam uns 10 minutos. De Belo Horizonte a Buenos Aires, cerca de 1 hora. (Conta feita em linha reta e na velocidade máxima, sem decolagem e pouso.)
@@ -41,8 +39,6 @@ Fontes: British Airways, "Celebrating Concorde" (velocidade, esticada, primeiro 
 ```
 Avião da semana: Concorde
 
-Avião da semana: Concorde.
-
 Ele voava a duas vezes a velocidade do som: 2.160 km/h, a até 18 mil metros de altura. De Londres a Nova York, levava pouco menos de 3h30.
 
 Nessa velocidade, de São Paulo ao Rio seriam uns 10 minutos. De Belo Horizonte a Buenos Aires, cerca de 1 hora. (Conta feita em linha reta e na velocidade máxima, sem decolagem e pouso.)
@@ -66,8 +62,6 @@ Fontes: British Airways, "Celebrating Concorde" (velocidade, esticada, primeiro 
 
 ```
 Avião da semana: Concorde
-
-Avião da semana: Concorde.
 
 Ele voava a duas vezes a velocidade do som: 2.160 km/h, a até 18 mil metros de altura. De Londres a Nova York, levava pouco menos de 3h30.
 

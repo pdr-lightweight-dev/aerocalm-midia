@@ -1,6 +1,6 @@
 # Reel de humor "Papai Noel e o medo de voar" (quinta, 24/12/2026, 08:00)
 
-Vídeo: video.mp4 (31 s, em looping). Música: "Bossa Nova Study Session" (alex-morgan, Pixabay 552760). Capa: capa.png.
+Vídeo: video.mp4 (31 s, em looping). Música: "Lofi Coffee Shop" (alex-morgan, Pixabay 568150). Capa: capa.png.
 
 ## Instagram
 

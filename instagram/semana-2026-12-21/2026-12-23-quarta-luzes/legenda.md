@@ -1,6 +1,6 @@
 # Reel "Por que as luzes da cabine diminuem?" (quarta, 23/12/2026, 08:00)
 
-Vídeo: video.mp4 (38 s, em looping). Música: "Blues Jazz Rainy Night" (alex-morgan, Pixabay 552797). Capa: capa.png.
+Vídeo: video.mp4 (38 s, em looping). Música: "Lo-fi Sentimental Jazzy Love" (sonican, Pixabay 473154). Capa: capa.png.
 
 ## Instagram
 

@@ -1,6 +1,6 @@
 # Reel "Por que o ouvido tampa no avião?" (segunda, 28/12/2026, 08:00)
 
-Vídeo: video.mp4 (40 s, em looping). Música: "Blues Lofi" (zephiramusic, Pixabay 602637), abafada até o ouvido destampar. Capa: capa.png.
+Vídeo: video.mp4 (40 s, em looping). Música: "Dreamy Lofi" (zephiramusic, Pixabay 590502), abafada até o ouvido destampar. Capa: capa.png.
 
 ## Instagram
 

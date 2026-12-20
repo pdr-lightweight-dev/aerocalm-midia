@@ -12,7 +12,7 @@ A agência europeia de segurança da aviação (EASA) explica que diminuir as lu
 
 De dia, pelo mesmo cuidado, pedem a janela aberta: assim a tripulação enxerga bem o lado de fora.
 
-É um cuidado de todo voo, não um aviso. As luzes voltam logo depois.
+Pra quê? Decolagem e pouso são as partes mais movimentadas do voo. Se em algum momento for preciso sair do avião, os olhos de todo mundo já estarão acostumados com a luz de fora, sem perder tempo. É raro, e é por isso mesmo que se faz em todo voo: por precaução. As luzes voltam logo depois.
 
 Até os seus olhos fazem aquecimento antes de voar.
 
@@ -30,7 +30,7 @@ A agência europeia de segurança da aviação (EASA) explica que diminuir as lu
 
 De dia, pelo mesmo cuidado, pedem a janela aberta: assim a tripulação enxerga bem o lado de fora.
 
-É um cuidado de todo voo, não um aviso. As luzes voltam logo depois.
+Pra quê? Decolagem e pouso são as partes mais movimentadas do voo. Se em algum momento for preciso sair do avião, os olhos de todo mundo já estarão acostumados com a luz de fora, sem perder tempo. É raro, e é por isso mesmo que se faz em todo voo: por precaução. As luzes voltam logo depois.
 
 Até os seus olhos fazem aquecimento antes de voar.
 
@@ -48,7 +48,7 @@ A agência europeia de segurança da aviação (EASA) explica que diminuir as lu
 
 De dia, pelo mesmo cuidado, pedem a janela aberta: assim a tripulação enxerga bem o lado de fora.
 
-É um cuidado de todo voo, não um aviso. As luzes voltam logo depois.
+Pra quê? Decolagem e pouso são as partes mais movimentadas do voo. Se em algum momento for preciso sair do avião, os olhos de todo mundo já estarão acostumados com a luz de fora, sem perder tempo. É raro, e é por isso mesmo que se faz em todo voo: por precaução. As luzes voltam logo depois.
 
 Até os seus olhos fazem aquecimento antes de voar.
 
@@ -60,9 +60,9 @@ Fontes: EASA, "The how's and whys of flying"; FAA, Aeronautical Information Manu
 
 Por que as luzes da cabine diminuem na decolagem e no pouso à noite?
 
-Para os seus olhos já estarem acostumados com o escuro de fora. Segundo a FAA, o ajuste completo leva uns 30 minutos. De dia, pelo mesmo cuidado, pedem a janela aberta, para a tripulação enxergar bem o lado de fora.
+Para os seus olhos já estarem acostumados com o escuro de fora. O ajuste completo leva uns 30 minutos, segundo a FAA.
 
-É um cuidado de todo voo, não um aviso.
+Pra quê? Se em algum momento for preciso sair do avião, os olhos de todo mundo já estarão prontos, sem perder tempo. É raro, e por isso se faz em todo voo: por precaução.
 
 Fontes: EASA e FAA.
 Grátis no iPhone e no Android: aerocalm.com.br
@@ -70,6 +70,6 @@ Grátis no iPhone e no Android: aerocalm.com.br
 ## WhatsApp (canal)
 
 *Por que as luzes da cabine diminuem?*
-Para os olhos de todo mundo já estarem acostumados com o escuro de fora. O ajuste completo leva uns 30 minutos, segundo a FAA. É um cuidado de todo voo, não um aviso.
+Para os olhos de todo mundo já estarem acostumados com o escuro de fora. O ajuste completo leva uns 30 minutos, segundo a FAA. Pra quê? Se um dia for preciso sair do avião, ninguém perde tempo esperando a vista se acostumar. É raro, e por isso se faz em todo voo.
 Até os seus olhos fazem aquecimento antes de voar.
 aerocalm.com.br

@@ -4,7 +4,7 @@ Imagens: 01.png a 07.png (7 telas).
 
 ## Instagram, Facebook e TikTok (modo foto)
 
-Vai voar no fim de ano e o medo chegou antes do embarque?
+Vai voar no fim de ano e o frio na barriga chegou antes do embarque?
 
 Arraste para ver 5 coisas que ajudam desde antes de sair de casa.
 
@@ -14,7 +14,7 @@ No aerocalm, cada barulho e cada balanço do voo tem uma explicação simples, m
 
 ## Threads
 
-Vai voar no fim de ano e o medo chegou antes do embarque?
+Vai voar no fim de ano e o frio na barriga chegou antes do embarque?
 
 Arraste para ver 5 coisas que ajudam desde antes de sair de casa.
 
@@ -24,6 +24,6 @@ No aerocalm, cada barulho e cada balanço do voo tem uma explicação simples, m
 
 ## Canal do WhatsApp
 
-*Vai voar no fim de ano com medo?*
+*Vai voar no fim de ano?*
 5 coisas que ajudam antes de embarcar: chegue com folga, escolha o assento que acalma você, conte para a tripulação, deixe a distração baixada e leve o aerocalm, que funciona no modo avião.
 aerocalm.com.br

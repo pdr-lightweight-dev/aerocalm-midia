@@ -1,0 +1,75 @@
+# Reel "Por que as luzes da cabine diminuem?" (quarta, 23/12/2026, 08:00)
+
+Vídeo: video.mp4 (38 s, em looping). Música: "Blues Jazz Rainy Night" (alex-morgan, Pixabay 552797). Capa: capa.png.
+
+## Instagram
+
+Por que as luzes da cabine diminuem na decolagem e no pouso à noite?
+
+Para os seus olhos já estarem acostumados com o escuro de fora.
+
+A agência europeia de segurança da aviação (EASA) explica que diminuir as luzes antes ajuda tripulação e passageiros a se acostumarem com pouca luz. E os olhos demoram: segundo a FAA, o ajuste completo ao escuro leva uns 30 minutos.
+
+De dia, pelo mesmo cuidado, pedem a janela aberta: assim a tripulação enxerga bem o lado de fora.
+
+É um cuidado de todo voo, não um aviso. As luzes voltam logo depois.
+
+Até os seus olhos fazem aquecimento antes de voar.
+
+No aerocalm, cada barulho e cada balanço do voo tem uma explicação simples, mesmo sem internet. Grátis no iPhone e no Android. Link na bio.
+
+Fontes: EASA, "The how's and whys of flying"; FAA, Aeronautical Information Manual, capítulo 8 (visão à noite).
+
+## TikTok e YouTube (título: "Por que as luzes da cabine diminuem?")
+
+Por que as luzes da cabine diminuem na decolagem e no pouso à noite?
+
+Para os seus olhos já estarem acostumados com o escuro de fora.
+
+A agência europeia de segurança da aviação (EASA) explica que diminuir as luzes antes ajuda tripulação e passageiros a se acostumarem com pouca luz. E os olhos demoram: segundo a FAA, o ajuste completo ao escuro leva uns 30 minutos.
+
+De dia, pelo mesmo cuidado, pedem a janela aberta: assim a tripulação enxerga bem o lado de fora.
+
+É um cuidado de todo voo, não um aviso. As luzes voltam logo depois.
+
+Até os seus olhos fazem aquecimento antes de voar.
+
+No aerocalm, cada barulho e cada balanço do voo tem uma explicação simples, mesmo sem internet. Grátis no iPhone e no Android. Procure por aerocalm.
+
+Fontes: EASA, "The how's and whys of flying"; FAA, Aeronautical Information Manual, capítulo 8 (visão à noite).
+
+## Facebook
+
+Por que as luzes da cabine diminuem na decolagem e no pouso à noite?
+
+Para os seus olhos já estarem acostumados com o escuro de fora.
+
+A agência europeia de segurança da aviação (EASA) explica que diminuir as luzes antes ajuda tripulação e passageiros a se acostumarem com pouca luz. E os olhos demoram: segundo a FAA, o ajuste completo ao escuro leva uns 30 minutos.
+
+De dia, pelo mesmo cuidado, pedem a janela aberta: assim a tripulação enxerga bem o lado de fora.
+
+É um cuidado de todo voo, não um aviso. As luzes voltam logo depois.
+
+Até os seus olhos fazem aquecimento antes de voar.
+
+No aerocalm, cada barulho e cada balanço do voo tem uma explicação simples, mesmo sem internet. Grátis no iPhone e no Android. aerocalm.com.br
+
+Fontes: EASA, "The how's and whys of flying"; FAA, Aeronautical Information Manual, capítulo 8 (visão à noite).
+
+## Threads (até 500 caracteres)
+
+Por que as luzes da cabine diminuem na decolagem e no pouso à noite?
+
+Para os seus olhos já estarem acostumados com o escuro de fora. Segundo a FAA, o ajuste completo leva uns 30 minutos. De dia, pelo mesmo cuidado, pedem a janela aberta, para a tripulação enxergar bem o lado de fora.
+
+É um cuidado de todo voo, não um aviso.
+
+Fontes: EASA e FAA.
+Grátis no iPhone e no Android: aerocalm.com.br
+
+## WhatsApp (canal)
+
+*Por que as luzes da cabine diminuem?*
+Para os olhos de todo mundo já estarem acostumados com o escuro de fora. O ajuste completo leva uns 30 minutos, segundo a FAA. É um cuidado de todo voo, não um aviso.
+Até os seus olhos fazem aquecimento antes de voar.
+aerocalm.com.br
